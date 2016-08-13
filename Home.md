@@ -1,0 +1,1 @@
+Bonjour à tous ! Je suis Franck. Avec l’aménagement que j’ai fait dans mon jardin, j’étais obligé d’acheter du mobilier extérieur et pour ceci, j’ai pris quelques idées sur [http://www.jolietesteuse.com/](http://www.jolietesteuse.com/) et en passant dans la catégorie design, j’ai aussi trouvé quelques idées pour améliorer mon intérieur. 
